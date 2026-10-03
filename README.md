@@ -70,6 +70,7 @@ Here's a snapshot of what I reach for most often:
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Joomla](https://img.shields.io/badge/Joomla-5091CD?style=for-the-badge&logo=joomla&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![Boot.dev](https://img.shields.io/badge/Boot.dev-Active-00D4FF?style=for-the-badge)
 
 </div>
 
