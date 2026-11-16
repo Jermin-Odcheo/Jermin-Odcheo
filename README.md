@@ -75,7 +75,18 @@ Here's a snapshot of what I reach for most often:
 </div>
 
 ---
+## Certifications
 
+<div align="center">
+
+| Certification | Issuer | Badge |
+|---------------|--------|-------|
+| CRUD Operations in MongoDB | [MongoDB](https://www.credly.com/org/mongodb) | [![View on Credly](https://img.shields.io/badge/Credly-View%20Badge-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/4600b268-d465-4e85-b8c3-f961a7963e73/public_url) |
+| Data Fundamentals | [IBM SkillsBuild](https://www.credly.com/org/ibm-skillsbuild) | [![View on Credly](https://img.shields.io/badge/Credly-View%20Badge-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/53e3859d-fc2f-4064-bfe5-74b62ccdc5e1/public_url) |
+
+</div>
+
+---
 ## Featured Projects
 
 > Projects are tagged by type. Click any project to explore!
